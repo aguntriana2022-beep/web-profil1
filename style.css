@@ -1,0 +1,26 @@
+.sosmed h2 {
+  color: rgb(#,0,0);
+  font-size:20px;
+  padding:5px;
+}
+.icon{
+  text-align: center;
+  margin-top: 20px;
+}
+.icon a {
+  font-family: Arial,Sans-Serif;
+  margin: 0 10px;
+  font-size: 20px;
+}
+.icon a:hover{
+  color:grey
+}
+footer {
+  text-align: center;       /* tulisan rata tengah */
+  background: #f0f0f0;      /* warna latar abu-abu muda */
+  padding: 15px 0;          /* jarak atas bawah */
+  font-size: 14px;          /* ukuran font lebih kecil */
+  color: #333;              /* warna tulisan */
+  margin-top: 30px;         /* jarak dari konten atasnya */
+  border-top: 1px solid #ddd; /* garis pemisah atas */
+}
